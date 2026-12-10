@@ -1,0 +1,47 @@
+{
+  "version": "v1",
+  "assets": {
+    "TerrainAtlas.png": {
+      "width": 272,
+      "height": 192,
+      "bytes": 128317,
+      "sha256": "dbe3619a75f66c047fa2b7a49564e58cb6a034bde5c1392f8018d6f32a6f0bfb"
+    },
+    "RoadMaterials.png": {
+      "width": 64,
+      "height": 16,
+      "bytes": 2187,
+      "sha256": "b9094dd32ed232626d8eab24223b08b97410ce0a81d23fea8b66a620038ffbe1"
+    },
+    "SoilOverlays.png": {
+      "width": 64,
+      "height": 16,
+      "bytes": 2005,
+      "sha256": "0a5217f1c617bd16410202cdd55234dc4185bd4941e7ff09ecc9cc81b0339a29"
+    },
+    "PeopleAtlas.png": {
+      "width": 256,
+      "height": 256,
+      "bytes": 109393,
+      "sha256": "1a8bd5ab575a6fc3d02ecaae102ece272714c05c360b27b31e44e6f831539986"
+    },
+    "LivestockAtlas.png": {
+      "width": 240,
+      "height": 384,
+      "bytes": 77968,
+      "sha256": "54f973601e9e846930e6af414b4bfe772f981c12db7305b3ac8267553abc7e72"
+    },
+    "CropAtlas.png": {
+      "width": 128,
+      "height": 272,
+      "bytes": 30274,
+      "sha256": "04f6a3d0691146132968d4bdb746d84b6a9e46a0f2b9ab77e4aa9b325a76601c"
+    },
+    "MachineryAtlas.png": {
+      "width": 1024,
+      "height": 896,
+      "bytes": 105197,
+      "sha256": "b441a4951b96c8a7edaff1bb2565d7004a980ceb3501782dacf3ee46473d63b9"
+    }
+  }
+}
